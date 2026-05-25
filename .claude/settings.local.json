@@ -4,7 +4,11 @@
       "Bash(mkdir -p \"d:/ClawData/VSCC/document-data-validator/.claude\")",
       "Bash(python -c \"import ast; ast.parse\\(open\\('scripts/read_structured_file.py'\\).read\\(\\)\\); print\\('Syntax OK'\\)\")",
       "Bash(python -c \"import ast; ast.parse\\(open\\('scripts/read_structured_file.py', encoding='utf-8'\\).read\\(\\)\\); print\\('Syntax OK'\\)\")",
-      "Bash(python scripts/read_structured_file.py --help)"
+      "Bash(python scripts/read_structured_file.py --help)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:support.claude.com)",
+      "Bash(gh api *)"
     ],
     "additionalDirectories": [
       "d:\\ClawData\\VSCC\\document-data-validator"

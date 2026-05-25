@@ -1,0 +1,6 @@
+# Core dependencies
+openpyxl>=3.1.0      # .xlsx support
+xlrd>=2.0.0          # .xls support (legacy format)
+
+# Optional: for .docx support (not yet integrated)
+# python-docx>=1.1.0

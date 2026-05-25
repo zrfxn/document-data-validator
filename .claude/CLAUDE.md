@@ -4,11 +4,14 @@
 
 ```
 .
-├── SKILL.md                          # Claude Code Skill 定义
+├── SKILL.md                          # Skill 定义（前注 + 执行流程 + 质量清单）
+├── README.md                         # 中英双语项目说明
+├── requirements.txt                  # Python 依赖（openpyxl / xlrd）
+├── .gitignore
 ├── scripts/
-│   └── read_structured_file.py       # 辅助脚本：读取 CSV/Excel/JSON 并搜索
+│   └── read_structured_file.py       # 结构化数据文件读取辅助脚本
 └── .claude/
-    └── CLAUDE.md                     # 本文件
+    └── CLAUDE.md                     # 本文件（项目级文档）
 ```
 
 ## Skill 用途
@@ -35,4 +38,4 @@ python scripts/read_structured_file.py <文件路径> [options]
 
 - SKILL.md 的 `allowed-tools` 列表决定该 Skill 执行时可调用的工具
 - 添加新工具或新文件后，同步更新 SKILL.md
-- 脚本需要保持零外部依赖或明确的 pip install 提示
+- 脚本依赖见 `requirements.txt`：`pip install -r requirements.txt`

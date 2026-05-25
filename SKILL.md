@@ -1,16 +1,30 @@
 ---
 name: document-data-validator
-version: 1.0.0
 description: >
-  文件数据验证器。当用户提供的文字中包含文件引用（文件名/编号/路径）、条款名称、具体数字时，
-  自动定位实际文件并逐条核验文字中的信息是否与原文完全一致。
-  严格遵循零编造原则：文件不存在报"文件不存在"，条款找不到报"条款未找到"，
-  数据不一致报"数据不符"，任何情况下都不推测、不补全、不捏造。
-  适用场景：合同核查、财务数据核验、政策条款比对、需求文档数字校验、标准文件引用核实等。
-author: zr_fx
-homepage: https://github.com/zr_fx/document-data-validator
-agent_created: true
-allowed-tools: Read, Bash, WebSearch, WebFetch, Grep, Glob, TodoWrite, Write, Edit
+  验证用户文字中引用的文件、条款和数字是否与原文完全一致。自动定位文件、逐条逐数核验、严格零编造。
+  Document data validator — cross-checks file references, clauses, and
+  figures against actual source files. Zero fabrication.
+allowed-tools:
+  - Read
+  - Bash
+  - Grep
+  - Glob
+  - WebSearch
+  - WebFetch
+  - TodoWrite
+  - Write
+  - Edit
+metadata:
+  author: zr_fx
+  homepage: https://github.com/zr_fx/document-data-validator
+  license: MIT
+  version: 1.0.0
+  tags:
+    - document-validation
+    - data-verification
+    - contract-review
+    - compliance
+  category: data-processing
 ---
 
 # 文档数据验证器 (Document Data Validator)
