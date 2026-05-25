@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"d:/ClawData/VSCC/document-data-validator/.claude\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('scripts/read_structured_file.py'\\).read\\(\\)\\); print\\('Syntax OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('scripts/read_structured_file.py', encoding='utf-8'\\).read\\(\\)\\); print\\('Syntax OK'\\)\")",
+      "Bash(python scripts/read_structured_file.py --help)"
+    ],
+    "additionalDirectories": [
+      "d:\\ClawData\\VSCC\\document-data-validator"
+    ]
+  }
+}
